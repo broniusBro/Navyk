@@ -1,5 +1,5 @@
 {
-  "_about": "Изменчивые значения модуля p1 «Claude Code: основы»: названия элементов интерфейса Claude Code (на английском, как в приложении), клавиши, планы и лимиты. Подставляются в {{data.<раздел>.<ключ>}} при сборке. Источники и даты — content/data/volatile/p1.md. Проверено 2026-10-14. Переводы uk/en/pl добавят переводчики.",
+  "_about": "Изменчивые значения модуля p1 «Claude Code: основы»: названия элементов интерфейса Claude Code (на английском, как в приложении), клавиши, планы и лимиты. Подставляются в {{data.<раздел>.<ключ>}} при сборке. Источники и даты — content/data/volatile/p1.md. Проверено 2026-12-01. Переводы uk/en/pl добавят переводчики.",
   "ui_paths": {
     "p1_shift_tab": {
       "label": "Shift+Tab",
@@ -175,10 +175,10 @@
   },
   "plans": {
     "p1_cli_accounts": {
-      "ru": "подписка Pro, Max, Team или Enterprise, аккаунт Claude Console с оплатой API или доступ через облачного провайдера (Amazon Bedrock, Google Cloud, Microsoft Foundry)",
-      "uk": "підписка Pro, Max, Team або Enterprise, акаунт Claude Console з оплатою API або доступ через хмарного провайдера (Amazon Bedrock, Google Cloud, Microsoft Foundry)",
-      "en": "a Pro, Max, Team or Enterprise subscription, a Claude Console account with API billing, or access through a cloud provider (Amazon Bedrock, Google Cloud, Microsoft Foundry)",
-      "pl": "subskrypcja Pro, Max, Team lub Enterprise, konto Claude Console z płatnościami za API albo dostęp przez dostawcę chmury (Amazon Bedrock, Google Cloud, Microsoft Foundry)"
+      "ru": "подписка Pro, Max, Ultra, Team или Enterprise, аккаунт Claude Console с оплатой API или доступ через облачного провайдера (Amazon Bedrock, Google Cloud Agent Platform, Microsoft Foundry)",
+      "uk": "підписка Pro, Max, Ultra, Team або Enterprise, акаунт Claude Console з оплатою API або доступ через хмарного провайдера (Amazon Bedrock, Google Cloud Agent Platform, Microsoft Foundry)",
+      "en": "a Pro, Max, Ultra, Team or Enterprise subscription, a Claude Console account with API billing, or access through a cloud provider (Amazon Bedrock, Google Cloud Agent Platform, Microsoft Foundry)",
+      "pl": "subskrypcja Pro, Max, Ultra, Team lub Enterprise, konto Claude Console z płatnościami za API albo dostęp przez dostawcę chmury (Amazon Bedrock, Google Cloud Agent Platform, Microsoft Foundry)"
     },
     "p1_desktop_plan": {
       "ru": "нужна платная подписка",
@@ -187,10 +187,10 @@
       "pl": "wymaga płatnej subskrypcji"
     },
     "p1_cloud_plans": {
-      "ru": "доступны на планах Pro, Max и Team, а также в Enterprise с местами premium или Chat + Claude Code",
-      "uk": "доступні на планах Pro, Max і Team, а також в Enterprise з місцями premium або Chat + Claude Code",
-      "en": "are available on Pro, Max and Team plans, and on Enterprise with premium or Chat + Claude Code seats",
-      "pl": "są dostępne w planach Pro, Max i Team, a także w Enterprise z miejscami premium lub Chat + Claude Code"
+      "ru": "доступны на планах Pro, Max, Ultra и Team, а также в Enterprise с местами premium или Chat + Claude Code",
+      "uk": "доступні на планах Pro, Max, Ultra і Team, а також в Enterprise з місцями premium або Chat + Claude Code",
+      "en": "are available on Pro, Max, Ultra and Team plans, and on Enterprise with premium or Chat + Claude Code seats",
+      "pl": "są dostępne w planach Pro, Max, Ultra i Team, a także w Enterprise z miejscami premium lub Chat + Claude Code"
     }
   },
   "limits": {

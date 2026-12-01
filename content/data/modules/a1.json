@@ -1,5 +1,5 @@
 {
-  "_about": "Изменчивые значения модуля a1 «Артефакты»: названия элементов интерфейса Claude (на английском, как в приложении), планы и лимиты. Подставляются в {{data.<раздел>.<ключ>}} при сборке. Источники и даты — content/data/volatile/a1.md. Проверено 2026-10-14. Переводы uk/en/pl добавят переводчики.",
+  "_about": "Изменчивые значения модуля a1 «Артефакты»: названия элементов интерфейса Claude (на английском, как в приложении), планы и лимиты. Подставляются в {{data.<раздел>.<ключ>}} при сборке. Источники и даты — content/data/volatile/a1.md. Проверено 2026-12-01. Переводы uk/en/pl добавят переводчики.",
   "ui_paths": {
     "a1_artifacts_tab": {
       "label": "Artifacts",
@@ -47,12 +47,12 @@
       }
     },
     "a1_output_dashboards": {
-      "label": "Output → Dashboards",
+      "label": "Output → Data",
       "hint": {
-        "ru": "в поле сообщения: результат → дашборд",
-        "uk": "у полі повідомлення: результат → дашборд",
-        "en": "in the message box",
-        "pl": "w polu wiadomości: wynik → dashboard"
+        "ru": "в поле сообщения: результат → данные (дашборды, бывший шаблон Dashboards)",
+        "uk": "у полі повідомлення: результат → дані (дашборди, колишній шаблон Dashboards)",
+        "en": "in the message box (formerly Dashboards)",
+        "pl": "w polu wiadomości: wynik → dane (dashboardy, dawniej szablon Dashboards)"
       }
     },
     "a1_settings_capabilities": {
@@ -67,10 +67,10 @@
     "a1_code_execution_toggle": {
       "label": "Code execution and file creation",
       "hint": {
-        "ru": "переключатель «выполнение кода и создание файлов»; в части справки он называется Cloud code execution and file creation",
-        "uk": "перемикач «виконання коду і створення файлів»; у частині довідки він називається Cloud code execution and file creation",
-        "en": "a toggle; some help articles call it Cloud code execution and file creation",
-        "pl": "przełącznik „wykonywanie kodu i tworzenie plików”; w części pomocy nazywa się Cloud code execution and file creation"
+        "ru": "переключатель «выполнение кода и создание файлов»; в обновлённых настройках он называется Create and edit files, а в части справки — Cloud code execution and file creation",
+        "uk": "перемикач «виконання коду і створення файлів»; в оновлених налаштуваннях він називається Create and edit files, а в частині довідки — Cloud code execution and file creation",
+        "en": "a toggle; in the updated Settings layout it's called Create and edit files, and some help articles call it Cloud code execution and file creation",
+        "pl": "przełącznik „wykonywanie kodu i tworzenie plików”; w zaktualizowanych ustawieniach nazywa się Create and edit files, a w części pomocy — Cloud code execution and file creation"
       }
     },
     "a1_edit_with_claude": {
@@ -128,12 +128,21 @@
       }
     },
     "a1_visibility_org": {
-      "label": "Everyone in your organization",
+      "label": "Anyone at [your organization's name]",
       "hint": {
-        "ru": "все в твоей организации",
-        "uk": "усі у твоїй організації",
+        "ru": "все в твоей организации; в окне вместо скобок стоит название компании",
+        "uk": "усі у твоїй організації; у вікні замість дужок стоїть назва компанії",
+        "en": "the window shows your organization's actual name",
+        "pl": "wszyscy w twojej organizacji; w oknie zamiast nawiasu jest nazwa firmy"
+      }
+    },
+    "a1_visibility_invited": {
+      "label": "Only people invited",
+      "hint": {
+        "ru": "только приглашённые люди",
+        "uk": "лише запрошені люди",
         "en": "",
-        "pl": "wszyscy w twojej organizacji"
+        "pl": "tylko zaproszone osoby"
       }
     },
     "a1_publish": {
@@ -190,6 +199,15 @@
         "pl": "tylko odczyt"
       }
     },
+    "a1_docs_commenters": {
+      "label": "Commenters",
+      "hint": {
+        "ru": "чтение и комментарии",
+        "uk": "перегляд і коментарі",
+        "en": "can read and comment",
+        "pl": "odczyt i komentarze"
+      }
+    },
     "a1_docs_editors": {
       "label": "Editors",
       "hint": {
@@ -208,10 +226,16 @@
       "pl": "we wszystkich planach, także w Free"
     },
     "a1_dashboards_plans": {
-      "ru": "Pro, Max, Team и Enterprise",
-      "uk": "Pro, Max, Team і Enterprise",
-      "en": "Pro, Max, Team and Enterprise",
-      "pl": "Pro, Max, Team i Enterprise"
+      "ru": "Pro, Max, Ultra, Team и Enterprise",
+      "uk": "Pro, Max, Ultra, Team і Enterprise",
+      "en": "Pro, Max, Ultra, Team and Enterprise",
+      "pl": "Pro, Max, Ultra, Team i Enterprise"
+    },
+    "a1_sheets_whiteboards_plans": {
+      "ru": "Pro, Max, Ultra, Team и Enterprise",
+      "uk": "Pro, Max, Ultra, Team і Enterprise",
+      "en": "Pro, Max, Ultra, Team and Enterprise",
+      "pl": "Pro, Max, Ultra, Team i Enterprise"
     },
     "a1_motion_plans": {
       "ru": "Team и Enterprise",
@@ -220,16 +244,16 @@
       "pl": "Team i Enterprise"
     },
     "a1_apps_storage_plans": {
-      "ru": "Pro, Max, Team и Enterprise",
-      "uk": "Pro, Max, Team і Enterprise",
-      "en": "Pro, Max, Team and Enterprise",
-      "pl": "Pro, Max, Team i Enterprise"
+      "ru": "Pro, Max, Ultra, Team и Enterprise",
+      "uk": "Pro, Max, Ultra, Team і Enterprise",
+      "en": "Pro, Max, Ultra, Team and Enterprise",
+      "pl": "Pro, Max, Ultra, Team i Enterprise"
     },
     "a1_link_sharing_personal": {
-      "ru": "на Free, Pro и Max",
-      "uk": "на Free, Pro і Max",
-      "en": "on Free, Pro and Max",
-      "pl": "w planach Free, Pro i Max"
+      "ru": "на Free, Pro, Max и Ultra",
+      "uk": "на Free, Pro, Max і Ultra",
+      "en": "on Free, Pro, Max and Ultra",
+      "pl": "w planach Free, Pro, Max i Ultra"
     },
     "a1_legacy_cutoff": {
       "ru": "16 сентября 2026 года",
@@ -244,10 +268,10 @@
       "pl": "14 grudnia 2026 r."
     },
     "a1_visibility_personal_plans": {
-      "ru": "Pro и Max",
-      "uk": "Pro і Max",
-      "en": "Pro and Max",
-      "pl": "Pro i Max"
+      "ru": "Pro, Max и Ultra",
+      "uk": "Pro, Max і Ultra",
+      "en": "Pro, Max and Ultra",
+      "pl": "Pro, Max i Ultra"
     },
     "a1_org_plans": {
       "ru": "Team и Enterprise",
@@ -264,10 +288,10 @@
       "pl": "zwykle ponad 15 linijek"
     },
     "a1_storage_max": {
-      "ru": "20 МБ на артефакт, только текст",
-      "uk": "20 МБ на артефакт, лише текст",
-      "en": "20 MB per artifact, text only",
-      "pl": "20 MB na artefakt, tylko tekst"
+      "ru": "по умолчанию до 100 МБ данных и 25 000 записей на артефакт (что наступит раньше); у старых артефактов — 20 МБ и только текст",
+      "uk": "за замовчуванням до 100 МБ даних і 25 000 записів на артефакт (що настане раніше); у старих артефактів — 20 МБ і лише текст",
+      "en": "by default up to 100 MB of data and 25,000 records per artifact, whichever comes first; legacy artifacts get 20 MB, text only",
+      "pl": "domyślnie do 100 MB danych i 25 000 rekordów na artefakt (co nastąpi wcześniej); starsze artefakty — 20 MB i tylko tekst"
     },
     "a1_docs_export_formats": {
       "ru": "Word (.docx), PDF, Markdown (.md) и Google Docs",

@@ -1,5 +1,5 @@
 {
-  "_about": "Изменчивые значения модуля p7 «Промпт-инжиниринг для продакшена». Подставляются в {{data.<раздел>.<ключ>}}. Префикс ключей pseven_ (а не p7_): регулярное выражение плейсхолдеров в scripts/build_content.py допускает только [a-z_]. Источники и даты — content/data/volatile/p7.md. Проверено 2026-10-14.",
+  "_about": "Изменчивые значения модуля p7 «Промпт-инжиниринг для продакшена». Подставляются в {{data.<раздел>.<ключ>}}. Префикс ключей pseven_ (а не p7_): регулярное выражение плейсхолдеров в scripts/build_content.py допускает только [a-z_]. Источники и даты — content/data/volatile/p7.md. Проверено 2026-12-01.",
   "models": {
     "pseven_new_name": {
       "ru": "Claude Sonnet 5.5",
@@ -14,10 +14,10 @@
       "pl": "claude-sonnet-5-5"
     },
     "pseven_old_name": {
-      "ru": "Claude Sonnet 4.5",
-      "uk": "Claude Sonnet 4.5",
-      "en": "Claude Sonnet 4.5",
-      "pl": "Claude Sonnet 4.5"
+      "ru": "Claude Haiku 4.5",
+      "uk": "Claude Haiku 4.5",
+      "en": "Claude Haiku 4.5",
+      "pl": "Claude Haiku 4.5"
     },
     "pseven_prefill_unsupported": {
       "ru": "Claude 4.6 и более новых моделях, а также в Claude Mythos Preview",

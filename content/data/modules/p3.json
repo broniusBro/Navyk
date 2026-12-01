@@ -1,5 +1,5 @@
 {
-  "_about": "Изменчивые значения модуля p3 «Автоматизация и запланированные задачи»: названия элементов интерфейса Claude Code (на английском, как в приложении), планы и лимиты. Подставляются в {{data.<раздел>.<ключ>}} при сборке. Префикс ключей pthree_ вместо p3_: регулярное выражение DATA_RE в scripts/build_content.py не допускает цифр в ключе. Источники и даты — content/data/volatile/p3.md. Проверено 2026-10-14. Переводы uk/en/pl добавлены 2026-10-14.",
+  "_about": "Изменчивые значения модуля p3 «Автоматизация и запланированные задачи»: названия элементов интерфейса Claude Code (на английском, как в приложении), планы и лимиты. Подставляются в {{data.<раздел>.<ключ>}} при сборке. Префикс ключей pthree_ вместо p3_: регулярное выражение DATA_RE в scripts/build_content.py не допускает цифр в ключе. Источники и даты — content/data/volatile/p3.md. Проверено 2026-12-01. Переводы uk/en/pl добавлены 2026-10-14.",
   "ui_paths": {
     "pthree_routines_page": {
       "label": "claude.ai/code/routines",
@@ -11,12 +11,12 @@
       }
     },
     "pthree_new_routine": {
-      "label": "New routine",
+      "label": "New task",
       "hint": {
-        "ru": "кнопка создания новой routine",
-        "uk": "кнопка створення нової routine",
-        "en": "",
-        "pl": "przycisk tworzenia nowej routine"
+        "ru": "кнопка создания задачи; в части аккаунтов она ещё называется New routine",
+        "uk": "кнопка створення завдання; у частині акаунтів вона ще називається New routine",
+        "en": "the button that creates a task; some accounts still show it as New routine",
+        "pl": "przycisk tworzenia zadania; na części kont nadal nazywa się New routine"
       }
     },
     "pthree_select_trigger": {
@@ -100,22 +100,22 @@
         "pl": "poziom dostępu do internetu w ustawieniach środowiska"
       }
     },
-    "pthree_network_trusted": {
-      "label": "Trusted",
+    "pthree_network_none": {
+      "label": "None",
       "hint": {
-        "ru": "только список доверенных доменов по умолчанию",
-        "uk": "лише список довірених доменів за замовчуванням",
-        "en": "only the default list of trusted domains",
-        "pl": "tylko domyślna lista zaufanych domen"
+        "ru": "без исходящего доступа в интернет",
+        "uk": "без вихідного доступу до інтернету",
+        "en": "no outbound internet access",
+        "pl": "bez wychodzącego dostępu do internetu"
       }
     },
-    "pthree_network_custom": {
-      "label": "Custom",
+    "pthree_network_limited": {
+      "label": "Limited",
       "hint": {
-        "ru": "свой список разрешённых доменов в поле Allowed domains",
-        "uk": "власний список дозволених доменів у полі Allowed domains",
-        "en": "your own list of permitted domains in the Allowed domains field",
-        "pl": "własna lista dozwolonych domen w polu Allowed domains"
+        "ru": "по умолчанию: базовый список доменов, пока стоит галочка Allow package managers, плюс твои домены в поле Allowed domains",
+        "uk": "за замовчуванням: типовий список доменів, поки стоїть позначка Allow package managers, плюс твої домени в полі Allowed domains",
+        "en": "the default: the standard domain allowlist while Allow package managers is ticked, plus your own domains in the Allowed domains field",
+        "pl": "domyślnie: standardowa lista domen, gdy zaznaczone jest Allow package managers, plus twoje domeny w polu Allowed domains"
       }
     },
     "pthree_network_full": {
@@ -128,21 +128,21 @@
       }
     },
     "pthree_desktop_new_routine": {
-      "label": "Code → Routines → New routine",
+      "label": "Code → Scheduled → New task",
       "hint": {
-        "ru": "в приложении Claude Desktop: вкладка Code, раздел Routines, новая задача",
-        "uk": "у застосунку Claude Desktop: вкладка Code, розділ Routines, нове завдання",
-        "en": "in the Claude Desktop app: the Code tab, then Routines, then a new task",
-        "pl": "w aplikacji Claude Desktop: karta Code, sekcja Routines, nowe zadanie"
+        "ru": "в приложении Claude Desktop: вкладка Code, раздел Scheduled в боковой панели, новая задача",
+        "uk": "у застосунку Claude Desktop: вкладка Code, розділ Scheduled на бічній панелі, нове завдання",
+        "en": "in the Claude Desktop app: the Code tab, then Scheduled in the sidebar, then a new task",
+        "pl": "w aplikacji Claude Desktop: karta Code, sekcja Scheduled na pasku bocznym, nowe zadanie"
       }
     },
     "pthree_desktop_local": {
-      "label": "Local",
+      "label": "Only on this computer",
       "hint": {
-        "ru": "локальная задача на твоём компьютере",
-        "uk": "локальне завдання на твоєму комп'ютері",
-        "en": "a local task on your computer",
-        "pl": "lokalne zadanie na twoim komputerze"
+        "ru": "переключатель в Advanced settings: задача выполняется на твоём компьютере",
+        "uk": "перемикач в Advanced settings: завдання виконується на твоєму комп'ютері",
+        "en": "a switch under Advanced settings: the task runs on your computer",
+        "pl": "przełącznik w Advanced settings: zadanie działa na twoim komputerze"
       }
     },
     "pthree_desktop_cloud": {
@@ -155,21 +155,21 @@
       }
     },
     "pthree_keep_awake": {
-      "label": "Settings > This computer > System > Keep computer awake",
+      "label": "Keep computer awake",
       "hint": {
-        "ru": "не давать компьютеру засыпать в простое",
-        "uk": "не давати комп'ютеру засинати під час простою",
-        "en": "stops the computer sleeping when idle",
-        "pl": "nie pozwala komputerowi usypiać przy bezczynności"
+        "ru": "в Settings > Desktop app или Settings > This computer > System: не давать компьютеру засыпать в простое",
+        "uk": "у Settings > Desktop app або Settings > This computer > System: не давати комп'ютеру засинати під час простою",
+        "en": "in Settings > Desktop app or Settings > This computer > System: stops the computer sleeping when idle",
+        "pl": "w Settings > Desktop app albo Settings > This computer > System: nie pozwala komputerowi usypiać przy bezczynności"
       }
     }
   },
   "plans": {
     "pthree_routines_plans": {
-      "ru": "Pro, Max, Team и Enterprise",
-      "uk": "Pro, Max, Team і Enterprise",
-      "en": "Pro, Max, Team and Enterprise",
-      "pl": "Pro, Max, Team i Enterprise"
+      "ru": "Pro, Max, Ultra, Team и Enterprise",
+      "uk": "Pro, Max, Ultra, Team і Enterprise",
+      "en": "Pro, Max, Ultra, Team and Enterprise",
+      "pl": "Pro, Max, Ultra, Team i Enterprise"
     },
     "pthree_routines_status": {
       "ru": "исследовательская версия (research preview): поведение, лимиты и API могут меняться",
@@ -197,11 +197,17 @@
       "en": "1 minute",
       "pl": "1 minuta"
     },
+    "pthree_desktop_min_interval": {
+      "ru": "1 час в форме, 1 минута, если расписание задаёт Claude",
+      "uk": "1 година у формі, 1 хвилина, якщо розклад задає Claude",
+      "en": "1 hour in the form, 1 minute if Claude sets the schedule",
+      "pl": "1 godzina w formularzu, 1 minuta, jeśli harmonogram ustawia Claude"
+    },
     "pthree_loop_expiry": {
-      "ru": "7 дней",
-      "uk": "7 днів",
-      "en": "7 days",
-      "pl": "7 dni"
+      "ru": "30 дней",
+      "uk": "30 днів",
+      "en": "30 days",
+      "pl": "30 dni"
     },
     "pthree_loop_max_tasks": {
       "ru": "50",
