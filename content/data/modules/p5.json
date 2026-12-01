@@ -1,5 +1,5 @@
 {
-  "_about": "Изменчивые значения модуля p5 «MCP»: версия спецификации MCP, бета-заголовок MCP connector, названия элементов интерфейса Claude (на английском, как в приложении), планы и лимиты. Подставляются в {{data.<раздел>.<ключ>}} при сборке. Префикс ключей pfive_ (а не p5_): регулярное выражение сборщика принимает в ключах только [a-z_]. Источники и даты — content/data/volatile/p5.md. Проверено 2026-11-01. Переводы uk/en/pl добавят переводчики.",
+  "_about": "Изменчивые значения модуля p5 «MCP»: версия спецификации MCP, бета-заголовок MCP connector, названия элементов интерфейса Claude (на английском, как в приложении), планы и лимиты. Подставляются в {{data.<раздел>.<ключ>}} при сборке. Префикс ключей pfive_ (а не p5_): регулярное выражение сборщика принимает в ключах только [a-z_]. Источники и даты — content/data/volatile/p5.md. Проверено 2026-12-01. Переводы uk/en/pl добавят переводчики.",
   "versions": {
     "pfive_mcp_spec": {
       "ru": "2026-07-28",
@@ -30,12 +30,12 @@
   },
   "ui_paths": {
     "pfive_customize_connectors": {
-      "label": "Customize → Connectors",
+      "label": "Plugins",
       "hint": {
-        "ru": "раздел claude.ai, где хранятся твои коннекторы",
-        "uk": "розділ claude.ai, де зберігаються твої конектори",
-        "en": "",
-        "pl": "sekcja claude.ai z twoimi konektorami"
+        "ru": "пункт в левой боковой панели claude.ai, где хранятся твои коннекторы (раньше — Customize → Connectors)",
+        "uk": "пункт на лівій бічній панелі claude.ai, де зберігаються твої конектори (раніше — Customize → Connectors)",
+        "en": "in the claude.ai left sidebar, where your connectors live (formerly Customize → Connectors)",
+        "pl": "pozycja na lewym pasku bocznym claude.ai z twoimi konektorami (wcześniej Customize → Connectors)"
       }
     },
     "pfive_add_custom": {

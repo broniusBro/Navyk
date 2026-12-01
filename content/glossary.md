@@ -199,7 +199,7 @@
 | способ проверки / доказательства | спосіб перевірки / докази | way to verify / evidence | pl: sposób na sprawdzenie / dowody. «Не можешь проверить — не выпускай» → «Не можеш перевірити — не випускай» → “If you can't verify it, don't ship it” → „Nie możesz sprawdzić — nie wypuszczaj”. |
 | артефакт | артефакт | artifact | Модуль a1. en: американское написание, как в интерфейсе Claude (не artefact). pl: artefakt. |
 | вкладка Artifacts | вкладка Artifacts | Artifacts | en: без слова «tab» после `{{data.ui_paths.a1_artifacts_tab}}` — подсказка уже содержит «the tab». |
-| шаблон (артефакта) | шаблон | template | Docs, Slides, Design, Dashboards, Motion не переводятся. |
+| шаблон (артефакта) | шаблон | template | Docs, Slides, Design, Data (раньше Dashboards), Sheets, Whiteboards, Motion не переводятся. |
 | живой документ | живий документ | living document | pl: żywy dokument. |
 | макет / лендинг | макет / лендинг | mockup / landing page | pl: makieta / strona docelowa. |
 | одностраничник | односторінковий сайт | one-pager | pl: one-pager / strona typu one-pager. |
@@ -212,7 +212,7 @@
 | снять с публикации | зняти з публікації | unpublish | Кнопка Unpublish. pl: cofnąć publikację. |
 | уровень доступа (просмотр / комментарии / правка) | рівень доступу (перегляд / коментування / редагування) | access level (view / comment / edit) | pl: podgląd / komentowanie / edycja. |
 | чужой артефакт — как файл от незнакомца | чужий артефакт — як файл від незнайомця | treat someone else's artifact like a file from a stranger | Правило из справки (a1.6). |
-| дашборд | дашборд | dashboard | Название функции — Dashboards (beta), не переводится. |
+| дашборд | дашборд | dashboard | Название функции — Claude Data (раньше Dashboards (beta)), не переводится. |
 | запрос к данным | запит до даних | data query | Не путать с «запрос» = prompt. |
 | время обновления (графика) | час оновлення | refresh time / last refreshed | |
 | сделка (в CRM) | угода | deal | pl: transakcja. Статусы Closed Won / Closed Lost не переводятся. |

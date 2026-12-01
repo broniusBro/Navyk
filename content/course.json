@@ -1118,16 +1118,16 @@
             {
               "id": "a1.7",
               "title": {
-                "ru": "Dashboards (бета)",
-                "uk": "Dashboards (бета)",
-                "en": "Dashboards (beta)",
-                "pl": "Dashboards (beta)"
+                "ru": "Claude Data: дашборды",
+                "uk": "Claude Data: дашборди",
+                "en": "Claude Data: dashboards",
+                "pl": "Claude Data: dashboardy"
               },
               "goal": "собрать дашборд из подключённых данных (Pro и выше)",
               "volatile": true,
               "free_preview": false,
               "sources": [
-                "https://support.claude.com/en/articles/17454700-get-started-with-claude-dashboards"
+                "https://support.claude.com/en/articles/17454700-get-started-with-claude-data"
               ],
               "exercises": [
                 "single_choice",
@@ -2621,7 +2621,8 @@
               "volatile": false,
               "free_preview": false,
               "sources": [
-                "https://code.claude.com/docs/en/routines.md"
+                "https://code.claude.com/docs/en/routines.md",
+                "https://code.claude.com/docs/en/cloud-environments.md"
               ],
               "exercises": [
                 "single_choice",

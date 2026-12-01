@@ -1,31 +1,31 @@
 {
-  "_about": "Изменчивые значения модуля a5 «Навыки и плагины»: названия элементов интерфейса Claude (на английском, как в приложении), планы и лимиты. Подставляются в {{data.<раздел>.<ключ>}} при сборке. Источники и даты — content/data/volatile/a5.md. Проверено 2026-11-01. Переводы uk/en/pl добавят переводчики.",
+  "_about": "Изменчивые значения модуля a5 «Навыки и плагины»: названия элементов интерфейса Claude (на английском, как в приложении), планы и лимиты. Подставляются в {{data.<раздел>.<ключ>}} при сборке. Источники и даты — content/data/volatile/a5.md. Проверено 2026-12-01. Переводы uk/en/pl добавят переводчики.",
   "ui_paths": {
     "a5_customize": {
-      "label": "Customize",
+      "label": "Plugins",
       "hint": {
-        "ru": "меню настройки Claude в левой боковой панели",
-        "uk": "меню налаштування Claude на лівій бічній панелі",
-        "en": "Claude's customisation menu",
-        "pl": "menu dostosowywania Claude na lewym pasku bocznym"
+        "ru": "пункт в левой боковой панели; раньше назывался Customize",
+        "uk": "пункт на лівій бічній панелі; раніше називався Customize",
+        "en": "in the left sidebar; formerly called Customize",
+        "pl": "pozycja na lewym pasku bocznym; wcześniej nazywała się Customize"
       }
     },
     "a5_customize_skills": {
-      "label": "Customize → Skills",
+      "label": "Plugins",
       "hint": {
-        "ru": "боковая панель → настройка → вкладка навыков",
-        "uk": "бічна панель → налаштування → вкладка навичок",
-        "en": "in the left sidebar",
-        "pl": "pasek boczny → dostosowywanie → karta skilli"
+        "ru": "пункт в левой боковой панели, раньше — Customize → Skills; список можно сузить до навыков фильтром",
+        "uk": "пункт на лівій бічній панелі, раніше — Customize → Skills; список можна звузити до навичок фільтром",
+        "en": "in the left sidebar, formerly Customize → Skills; a filter shows skills only",
+        "pl": "pozycja na lewym pasku bocznym, wcześniej Customize → Skills; listę można zawęzić filtrem do skilli"
       }
     },
     "a5_upload_skill": {
       "label": "+ → + Create skill → Upload a skill",
       "hint": {
-        "ru": "загрузить навык из ZIP-архива",
-        "uk": "завантажити навичку з ZIP-архіву",
-        "en": "from a ZIP file",
-        "pl": "wgraj skill z archiwum ZIP"
+        "ru": "загрузить навык из ZIP-архива; так кнопки названы в справке для раздела Customize → Skills, на новой странице Plugins они могут выглядеть иначе",
+        "uk": "завантажити навичку з ZIP-архіву; так кнопки названо в довідці для розділу Customize → Skills, на новій сторінці Plugins вони можуть виглядати інакше",
+        "en": "from a ZIP file; the Help Center names these buttons for Customize → Skills, and they may look different on the new Plugins page",
+        "pl": "wgraj skill z archiwum ZIP; tak przyciski nazywa pomoc dla sekcji Customize → Skills, na nowej stronie Plugins mogą wyglądać inaczej"
       }
     },
     "a5_add": {
@@ -58,10 +58,10 @@
     "a5_customize_plugins_discover": {
       "label": "Customize → Plugins → Discover",
       "hint": {
-        "ru": "боковая панель → настройка → плагины → каталог",
-        "uk": "бічна панель → налаштування → плагіни → каталог",
-        "en": "in the left sidebar",
-        "pl": "pasek boczny → dostosowywanie → wtyczki → katalog"
+        "ru": "путь в старом виде интерфейса: настройка → вкладка плагинов → каталог",
+        "uk": "шлях у старому вигляді інтерфейсу: налаштування → вкладка плагінів → каталог",
+        "en": "the path in the old layout",
+        "pl": "ścieżka w starym wyglądzie interfejsu: dostosowywanie → karta wtyczek → katalog"
       }
     },
     "a5_slash_menu": {
@@ -76,10 +76,10 @@
     "a5_directory_tabs": {
       "label": "Skills · Connectors · Plugins",
       "hint": {
-        "ru": "вкладки навыков, коннекторов и плагинов",
-        "uk": "вкладки навичок, конекторів і плагінів",
-        "en": "",
-        "pl": "karty skilli, konektorów i wtyczek"
+        "ru": "вкладки навыков, коннекторов и плагинов в старом разделе Customize",
+        "uk": "вкладки навичок, конекторів і плагінів у старому розділі Customize",
+        "en": "tabs in the old Customize section",
+        "pl": "karty skilli, konektorów i wtyczek w starej sekcji Customize"
       }
     },
     "a5_discover": {
@@ -94,10 +94,10 @@
     "a5_plugins_tab": {
       "label": "Plugins",
       "hint": {
-        "ru": "вкладка плагинов в Customize",
-        "uk": "вкладка плагінів у Customize",
-        "en": "",
-        "pl": "karta wtyczek w Customize"
+        "ru": "вкладка плагинов в старом разделе Customize",
+        "uk": "вкладка плагінів у старому розділі Customize",
+        "en": "the plugins tab in the old Customize section",
+        "pl": "karta wtyczek w starej sekcji Customize"
       }
     }
   },

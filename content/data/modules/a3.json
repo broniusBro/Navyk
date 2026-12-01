@@ -1,5 +1,5 @@
 {
-  "_about": "Изменчивые значения модуля a3 «Поиск и исследование»: названия элементов интерфейса Claude (на английском, как в приложении), планы и лимиты. Подставляются в {{data.<раздел>.<ключ>}} при сборке. Источники и даты — content/data/volatile/a3.md. Проверено 2026-11-01. Переводы uk/en/pl добавят переводчики.",
+  "_about": "Изменчивые значения модуля a3 «Поиск и исследование»: названия элементов интерфейса Claude (на английском, как в приложении), планы и лимиты. Подставляются в {{data.<раздел>.<ключ>}} при сборке. Источники и даты — content/data/volatile/a3.md. Проверено 2026-12-01. Переводы uk/en/pl добавят переводчики.",
   "ui_paths": {
     "a3_web_search": {
       "label": "Web search",
@@ -28,10 +28,10 @@
     "a3_effort": {
       "label": "Effort",
       "hint": {
-        "ru": "уровень усилий: Low, Medium, High, Max; в меню модели",
-        "uk": "рівень зусиль: Low, Medium, High, Max; у меню моделі",
-        "en": "Low, Medium, High or Max; in the model menu",
-        "pl": "poziom wysiłku: Low, Medium, High, Max; w menu modelu"
+        "ru": "уровень усилий: Low, Medium, High, Extra high (у новых моделей), Max; в меню модели",
+        "uk": "рівень зусиль: Low, Medium, High, Extra high (у нових моделей), Max; у меню моделі",
+        "en": "Low, Medium, High, Extra high (on newer models) or Max; in the model menu",
+        "pl": "poziom wysiłku: Low, Medium, High, Extra high (w nowszych modelach), Max; w menu modelu"
       }
     },
     "a3_thinking": {

@@ -1,22 +1,22 @@
 {
-  "_about": "Изменчивые значения модуля a4 «Коннекторы»: названия элементов интерфейса Claude (на английском, как в приложении), планы и лимиты. Подставляются в {{data.<раздел>.<ключ>}} при сборке. Источники и даты — content/data/volatile/a4.md. Проверено 2026-11-01. Переводы uk/en/pl добавлены.",
+  "_about": "Изменчивые значения модуля a4 «Коннекторы»: названия элементов интерфейса Claude (на английском, как в приложении), планы и лимиты. Подставляются в {{data.<раздел>.<ключ>}} при сборке. Источники и даты — content/data/volatile/a4.md. Проверено 2026-12-01. Переводы uk/en/pl добавлены.",
   "ui_paths": {
     "a4_customize_connectors": {
-      "label": "Customize → Connectors",
+      "label": "Plugins",
       "hint": {
-        "ru": "раздел, где хранятся все твои коннекторы",
-        "uk": "розділ, де зберігаються всі твої конектори",
-        "en": "where all your connectors live",
-        "pl": "sekcja, w której są wszystkie twoje konektory"
+        "ru": "пункт в левой боковой панели, раньше — Customize → Connectors: здесь твои коннекторы и каталог, список можно сузить до коннекторов фильтром",
+        "uk": "пункт на лівій бічній панелі, раніше — Customize → Connectors: тут твої конектори й каталог, список можна звузити до конекторів фільтром",
+        "en": "in the left sidebar, formerly Customize → Connectors: your connectors and the directory, with a filter to show connectors only",
+        "pl": "pozycja na lewym pasku bocznym, wcześniej Customize → Connectors: tu są twoje konektory i katalog, listę można zawęzić filtrem do konektorów"
       }
     },
     "a4_add_plus": {
       "label": "+",
       "hint": {
-        "ru": "кнопка рядом с заголовком Connectors, открывает каталог",
-        "uk": "кнопка поруч із заголовком Connectors, відкриває каталог",
-        "en": "the button next to the Connectors heading; opens the directory",
-        "pl": "przycisk obok nagłówka Connectors, otwiera katalog"
+        "ru": "кнопка рядом с заголовком Connectors в старом разделе Customize; на новой странице Plugins каталог идёт сразу под твоими плагинами",
+        "uk": "кнопка поруч із заголовком Connectors у старому розділі Customize; на новій сторінці Plugins каталог іде одразу під твоїми плагінами",
+        "en": "next to the Connectors heading in the old Customize section; on the new Plugins page the directory sits right below your plugins",
+        "pl": "przycisk obok nagłówka Connectors w starej sekcji Customize; na nowej stronie Plugins katalog jest od razu pod twoimi wtyczkami"
       }
     },
     "a4_browse_connectors": {
@@ -58,10 +58,10 @@
     "a4_add_custom": {
       "label": "+ Add → Add custom connector",
       "hint": {
-        "ru": "добавить свой коннектор",
-        "uk": "додати власний конектор",
-        "en": "",
-        "pl": "dodaj własny konektor"
+        "ru": "добавить свой коннектор; так кнопки названы в справке для раздела Customize → Connectors, на новой странице Plugins они могут выглядеть иначе",
+        "uk": "додати власний конектор; так кнопки названо в довідці для розділу Customize → Connectors, на новій сторінці Plugins вони можуть виглядати інакше",
+        "en": "the Help Center names these buttons for Customize → Connectors; they may look different on the new Plugins page",
+        "pl": "dodaj własny konektor; tak przyciski nazywa pomoc dla sekcji Customize → Connectors, na nowej stronie Plugins mogą wyglądać inaczej"
       }
     },
     "a4_continue": {

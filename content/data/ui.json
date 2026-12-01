@@ -1,5 +1,5 @@
 {
-  "_about": "Изменчивые значения для уроков: названия элементов интерфейса Claude (на английском, как в приложении), тарифы и лимиты. Подставляются в {{data.<раздел>.<ключ>}} при сборке (scripts/build_content.py). Источники и даты проверки — content/data/volatile/*.md. Проверено 2026-11-01.",
+  "_about": "Изменчивые значения для уроков: названия элементов интерфейса Claude (на английском, как в приложении), тарифы и лимиты. Подставляются в {{data.<раздел>.<ключ>}} при сборке (scripts/build_content.py). Источники и даты проверки — content/data/volatile/*.md. Проверено 2026-12-01.",
   "ui_paths": {
     "chat_input": {
       "ru": "внизу экрана",
@@ -188,7 +188,7 @@
       }
     },
     "model_improvement": {
-      "label": "Help improve our AI models",
+      "label": "Help Improve our AI models",
       "hint": {
         "ru": "переключатель улучшения моделей",
         "uk": "перемикач покращення моделей",
@@ -247,10 +247,10 @@
       "pl": "Pro, Max, Ultra, Team, Enterprise"
     },
     "memory_availability": {
-      "ru": "на Free, Pro, Max и Ultra включена по умолчанию; в Team и Enterprise её включает организация",
-      "uk": "на Free, Pro, Max і Ultra увімкнена за замовчуванням; у Team і Enterprise її вмикає організація",
-      "en": "on by default on Free, Pro, Max and Ultra; on Team and Enterprise the organization turns it on",
-      "pl": "w planach Free, Pro, Max i Ultra jest domyślnie włączona; w Team i Enterprise włącza ją organizacja"
+      "ru": "на Free, Pro, Max и Ultra включена по умолчанию; в Team и Enterprise доступность задаёт владелец: в новых организациях память включена сразу, в старых каждый включает её сам",
+      "uk": "на Free, Pro, Max і Ultra увімкнена за замовчуванням; у Team і Enterprise доступність визначає власник: у нових організаціях пам'ять увімкнена одразу, у старих кожен вмикає її сам",
+      "en": "on by default on Free, Pro, Max and Ultra; on Team and Enterprise the owner controls availability: in newer organizations it starts on, in older ones each member turns it on",
+      "pl": "w planach Free, Pro, Max i Ultra jest domyślnie włączona; w Team i Enterprise dostępność ustala właściciel: w nowszych organizacjach jest włączona od razu, w starszych każdy włącza ją sam"
     },
     "chat_search_availability": {
       "ru": "Pro, Max, Ultra, Team, Enterprise",
