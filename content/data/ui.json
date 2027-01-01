@@ -1,5 +1,5 @@
 {
-  "_about": "Изменчивые значения для уроков: названия элементов интерфейса Claude (на английском, как в приложении), тарифы и лимиты. Подставляются в {{data.<раздел>.<ключ>}} при сборке (scripts/build_content.py). Источники и даты проверки — content/data/volatile/*.md. Проверено 2026-10-13.",
+  "_about": "Изменчивые значения для уроков: названия элементов интерфейса Claude (на английском, как в приложении), тарифы и лимиты. Подставляются в {{data.<раздел>.<ключ>}} при сборке (scripts/build_content.py). Источники и даты проверки — content/data/volatile/*.md. Проверено 2027-01-01.",
   "ui_paths": {
     "chat_input": {
       "ru": "внизу экрана",
@@ -107,30 +107,30 @@
       }
     },
     "settings_instructions": {
-      "label": "Settings → Instructions for Claude",
+      "label": "Settings → Your Claude → Instructions",
       "hint": {
-        "ru": "инициалы слева внизу → настройки → инструкции для Claude",
-        "uk": "ініціали ліворуч унизу → налаштування → інструкції для Claude",
-        "en": "your initials, bottom left",
-        "pl": "inicjały w lewym dolnym rogu → ustawienia → instrukcje dla Claude"
+        "ru": "инициалы слева внизу → настройки → Your Claude → инструкции; в старом виде настроек поле называется Instructions for Claude",
+        "uk": "ініціали ліворуч унизу → налаштування → Your Claude → інструкції; у старому вигляді налаштувань поле називається Instructions for Claude",
+        "en": "your initials, bottom left; in the older Settings layout the field is called Instructions for Claude",
+        "pl": "inicjały w lewym dolnym rogu → ustawienia → Your Claude → instrukcje; w starym układzie ustawień pole nazywa się Instructions for Claude"
       }
     },
     "settings_memory": {
-      "label": "Settings → Memory",
+      "label": "Settings → Your Claude",
       "hint": {
-        "ru": "настройки → память",
-        "uk": "налаштування → пам'ять",
-        "en": "",
-        "pl": "ustawienia → pamięć"
+        "ru": "настройки → раздел Your Claude; в старом виде настроек — Settings → Memory",
+        "uk": "налаштування → розділ Your Claude; у старому вигляді налаштувань — Settings → Memory",
+        "en": "in the older Settings layout: Settings → Memory",
+        "pl": "ustawienia → sekcja Your Claude; w starym układzie ustawień — Settings → Memory"
       }
     },
     "memory_topics": {
       "label": "Topics",
       "hint": {
-        "ru": "темы памяти: всё, что помнит Claude",
-        "uk": "теми пам'яті: усе, що пам'ятає Claude",
-        "en": "everything Claude remembers",
-        "pl": "tematy pamięci: wszystko, co pamięta Claude"
+        "ru": "всё, что помнит Claude; открывается кнопкой Open рядом с Claude's memory",
+        "uk": "усе, що пам'ятає Claude; відкривається кнопкою Open поруч із Claude's memory",
+        "en": "everything Claude remembers; click Open next to Claude's memory",
+        "pl": "wszystko, co pamięta Claude; otwierasz je przyciskiem Open obok Claude's memory"
       }
     },
     "memory_delete": {
@@ -215,7 +215,7 @@
       }
     },
     "shared_chats_manage": {
-      "label": "Settings → Privacy → Shared chats → Manage",
+      "label": "Settings → Privacy → Your data → Shared chats → Manage",
       "hint": {
         "ru": "все публичные ссылки",
         "uk": "усі публічні посилання",
@@ -241,22 +241,22 @@
       "pl": "5"
     },
     "rag_plans": {
-      "ru": "Pro, Max, Team, Enterprise",
-      "uk": "Pro, Max, Team, Enterprise",
-      "en": "Pro, Max, Team, Enterprise",
-      "pl": "Pro, Max, Team, Enterprise"
+      "ru": "Pro, Max, Ultra, Team, Enterprise",
+      "uk": "Pro, Max, Ultra, Team, Enterprise",
+      "en": "Pro, Max, Ultra, Team, Enterprise",
+      "pl": "Pro, Max, Ultra, Team, Enterprise"
     },
     "memory_availability": {
-      "ru": "на Free, Pro и Max включена по умолчанию; в Team и Enterprise её включает организация",
-      "uk": "на Free, Pro і Max увімкнена за замовчуванням; у Team і Enterprise її вмикає організація",
-      "en": "on by default on Free, Pro and Max; on Team and Enterprise the organization turns it on",
-      "pl": "w planach Free, Pro i Max jest domyślnie włączona; w Team i Enterprise włącza ją organizacja"
+      "ru": "на Free, Pro, Max и Ultra включена по умолчанию; в Team и Enterprise её доступность определяет владелец организации",
+      "uk": "на Free, Pro, Max і Ultra увімкнена за замовчуванням; у Team і Enterprise її доступність визначає власник організації",
+      "en": "on by default on Free, Pro, Max and Ultra; on Team and Enterprise the organization owner decides whether it's available",
+      "pl": "w planach Free, Pro, Max i Ultra jest domyślnie włączona; w Team i Enterprise o jej dostępności decyduje właściciel organizacji"
     },
     "chat_search_availability": {
-      "ru": "Pro, Max, Team, Enterprise",
-      "uk": "Pro, Max, Team, Enterprise",
-      "en": "Pro, Max, Team, Enterprise",
-      "pl": "Pro, Max, Team, Enterprise"
+      "ru": "Pro, Max, Ultra, Team, Enterprise",
+      "uk": "Pro, Max, Ultra, Team, Enterprise",
+      "en": "Pro, Max, Ultra, Team, Enterprise",
+      "pl": "Pro, Max, Ultra, Team, Enterprise"
     },
     "incognito_availability": {
       "ru": "все тарифы, включая Free",
@@ -307,6 +307,12 @@
       "uk": "30 МБ",
       "en": "30 MB",
       "pl": "30 MB"
+    },
+    "project_files_max": {
+      "ru": "до 2000",
+      "uk": "до 2000",
+      "en": "up to 2,000",
+      "pl": "do 2000"
     },
     "rag_capacity_multiplier": {
       "ru": "до 10 раз",

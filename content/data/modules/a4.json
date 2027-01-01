@@ -1,13 +1,13 @@
 {
-  "_about": "Изменчивые значения модуля a4 «Коннекторы»: названия элементов интерфейса Claude (на английском, как в приложении), планы и лимиты. Подставляются в {{data.<раздел>.<ключ>}} при сборке. Источники и даты — content/data/volatile/a4.md. Проверено 2026-10-14. Переводы uk/en/pl добавлены.",
+  "_about": "Изменчивые значения модуля a4 «Коннекторы»: названия элементов интерфейса Claude (на английском, как в приложении), планы и лимиты. Подставляются в {{data.<раздел>.<ключ>}} при сборке. Источники и даты — content/data/volatile/a4.md. Проверено 2027-01-01. Переводы uk/en/pl добавлены.",
   "ui_paths": {
     "a4_customize_connectors": {
-      "label": "Customize → Connectors",
+      "label": "Plugins → Connectors",
       "hint": {
-        "ru": "раздел, где хранятся все твои коннекторы",
-        "uk": "розділ, де зберігаються всі твої конектори",
-        "en": "where all your connectors live",
-        "pl": "sekcja, w której są wszystkie twoje konektory"
+        "ru": "там все твои коннекторы; раньше раздел назывался Customize",
+        "uk": "там усі твої конектори; раніше розділ називався Customize",
+        "en": "where all your connectors live; formerly called Customize",
+        "pl": "tam są wszystkie twoje konektory; wcześniej sekcja nazywała się Customize"
       }
     },
     "a4_add_plus": {
@@ -83,12 +83,12 @@
       }
     },
     "a4_auth_options": {
-      "label": "Sign in now / Sign in when needed / No sign in",
+      "label": "OAuth / API key / No sign-in",
       "hint": {
-        "ru": "войти сейчас / войти, когда понадобится / без входа",
-        "uk": "увійти зараз / увійти, коли знадобиться / без входу",
-        "en": "",
-        "pl": "zaloguj teraz / zaloguj, gdy będzie potrzeba / bez logowania"
+        "ru": "вход через аккаунт сервиса / по ключу API / без входа",
+        "uk": "вхід через акаунт сервісу / за ключем API / без входу",
+        "en": "sign in with the service account / with an API key / no sign-in",
+        "pl": "logowanie kontem usługi / kluczem API / bez logowania"
       }
     },
     "a4_tool_access": {
@@ -154,10 +154,10 @@
       "pl": "wszystkich planach, łącznie z Free"
     },
     "a4_custom_plans": {
-      "ru": "Free, Pro, Max, Team и Enterprise",
-      "uk": "Free, Pro, Max, Team і Enterprise",
-      "en": "Free, Pro, Max, Team and Enterprise",
-      "pl": "Free, Pro, Max, Team i Enterprise"
+      "ru": "Free, Pro, Max, Ultra, Team и Enterprise",
+      "uk": "Free, Pro, Max, Ultra, Team і Enterprise",
+      "en": "Free, Pro, Max, Ultra, Team and Enterprise",
+      "pl": "Free, Pro, Max, Ultra, Team i Enterprise"
     },
     "a4_free_custom_max": {
       "ru": "только один",

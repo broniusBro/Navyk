@@ -1,17 +1,17 @@
 {
-  "_about": "Изменчивые значения модуля p7 «Промпт-инжиниринг для продакшена». Подставляются в {{data.<раздел>.<ключ>}}. Префикс ключей pseven_ (а не p7_): регулярное выражение плейсхолдеров в scripts/build_content.py допускает только [a-z_]. Источники и даты — content/data/volatile/p7.md. Проверено 2026-10-14.",
+  "_about": "Изменчивые значения модуля p7 «Промпт-инжиниринг для продакшена». Подставляются в {{data.<раздел>.<ключ>}}. Префикс ключей pseven_ (а не p7_): регулярное выражение плейсхолдеров в scripts/build_content.py допускает только [a-z_]. Источники и даты — content/data/volatile/p7.md. Проверено 2027-01-01.",
   "models": {
     "pseven_new_name": {
-      "ru": "Claude Sonnet 5.5",
-      "uk": "Claude Sonnet 5.5",
-      "en": "Claude Sonnet 5.5",
-      "pl": "Claude Sonnet 5.5"
+      "ru": "Claude Sonnet 5.6",
+      "uk": "Claude Sonnet 5.6",
+      "en": "Claude Sonnet 5.6",
+      "pl": "Claude Sonnet 5.6"
     },
     "pseven_new_id": {
-      "ru": "claude-sonnet-5-5",
-      "uk": "claude-sonnet-5-5",
-      "en": "claude-sonnet-5-5",
-      "pl": "claude-sonnet-5-5"
+      "ru": "claude-sonnet-5-6",
+      "uk": "claude-sonnet-5-6",
+      "en": "claude-sonnet-5-6",
+      "pl": "claude-sonnet-5-6"
     },
     "pseven_old_name": {
       "ru": "Claude Sonnet 4.5",

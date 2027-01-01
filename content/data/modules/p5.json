@@ -1,5 +1,5 @@
 {
-  "_about": "Изменчивые значения модуля p5 «MCP»: версия спецификации MCP, бета-заголовок MCP connector, названия элементов интерфейса Claude (на английском, как в приложении), планы и лимиты. Подставляются в {{data.<раздел>.<ключ>}} при сборке. Префикс ключей pfive_ (а не p5_): регулярное выражение сборщика принимает в ключах только [a-z_]. Источники и даты — content/data/volatile/p5.md. Проверено 2026-10-14. Переводы uk/en/pl добавят переводчики.",
+  "_about": "Изменчивые значения модуля p5 «MCP»: версия спецификации MCP, бета-заголовок MCP connector, названия элементов интерфейса Claude (на английском, как в приложении), планы и лимиты. Подставляются в {{data.<раздел>.<ключ>}} при сборке. Префикс ключей pfive_ (а не p5_): регулярное выражение сборщика принимает в ключах только [a-z_]. Источники и даты — content/data/volatile/p5.md. Проверено 2027-01-01. Переводы uk/en/pl добавят переводчики.",
   "versions": {
     "pfive_mcp_spec": {
       "ru": "2026-07-28",
@@ -22,10 +22,10 @@
   },
   "models": {
     "pfive_example_model_id": {
-      "ru": "claude-opus-5-5",
-      "uk": "claude-opus-5-5",
-      "en": "claude-opus-5-5",
-      "pl": "claude-opus-5-5"
+      "ru": "claude-opus-5-6",
+      "uk": "claude-opus-5-6",
+      "en": "claude-opus-5-6",
+      "pl": "claude-opus-5-6"
     }
   },
   "ui_paths": {
@@ -39,7 +39,7 @@
       }
     },
     "pfive_add_custom": {
-      "label": "+ → Add custom connector",
+      "label": "+ Add → Add custom connector",
       "hint": {
         "ru": "добавить свой коннектор по URL",
         "uk": "додати власний конектор за URL",
@@ -68,10 +68,10 @@
   },
   "plans": {
     "pfive_custom_plans": {
-      "ru": "Free, Pro, Max, Team и Enterprise (функция в бете)",
-      "uk": "Free, Pro, Max, Team і Enterprise (функція в беті)",
-      "en": "Free, Pro, Max, Team and Enterprise (beta feature)",
-      "pl": "Free, Pro, Max, Team i Enterprise (funkcja w wersji beta)"
+      "ru": "Free, Pro, Max, Ultra, Team и Enterprise",
+      "uk": "Free, Pro, Max, Ultra, Team і Enterprise",
+      "en": "Free, Pro, Max, Ultra, Team and Enterprise",
+      "pl": "Free, Pro, Max, Ultra, Team i Enterprise"
     },
     "pfive_free_custom_max": {
       "ru": "один",
@@ -80,10 +80,10 @@
       "pl": "jeden"
     },
     "pfive_team_custom_who": {
-      "ru": "только владелец организации (Owner)",
-      "uk": "лише власник організації (Owner)",
-      "en": "only the organisation's Owner",
-      "pl": "tylko właściciel organizacji (Owner)"
+      "ru": "только владелец организации (Owner или Primary Owner), а в Enterprise — ещё участник с ролью, которой разрешено управлять библиотеками",
+      "uk": "лише власник організації (Owner або Primary Owner), а в Enterprise — ще учасник із роллю, якій дозволено керувати бібліотеками",
+      "en": "only the organisation's Owners and Primary Owners (on Enterprise, also a member whose custom role can manage libraries)",
+      "pl": "tylko właściciel organizacji (Owner lub Primary Owner), a w Enterprise także członek z rolą, która może zarządzać bibliotekami"
     }
   },
   "limits": {
