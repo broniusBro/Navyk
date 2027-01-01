@@ -1,13 +1,13 @@
 {
-  "_about": "Изменчивые значения модуля a1 «Артефакты»: названия элементов интерфейса Claude (на английском, как в приложении), планы и лимиты. Подставляются в {{data.<раздел>.<ключ>}} при сборке. Источники и даты — content/data/volatile/a1.md. Проверено 2026-10-14. Переводы uk/en/pl добавят переводчики.",
+  "_about": "Изменчивые значения модуля a1 «Артефакты»: названия элементов интерфейса Claude (на английском, как в приложении), планы и лимиты. Подставляются в {{data.<раздел>.<ключ>}} при сборке. Источники и даты — content/data/volatile/a1.md. Проверено 2027-01-01. Переводы uk/en/pl добавят переводчики.",
   "ui_paths": {
     "a1_artifacts_tab": {
       "label": "Artifacts",
       "hint": {
-        "ru": "вкладка «Артефакты» в боковой панели, адрес claude.ai/artifacts",
-        "uk": "вкладка «Артефакти» на бічній панелі, адреса claude.ai/artifacts",
-        "en": "the tab in the sidebar, claude.ai/artifacts",
-        "pl": "zakładka „Artefakty” na pasku bocznym, adres claude.ai/artifacts"
+        "ru": "страница claude.ai/artifacts; на Free, Pro, Max и Ultra она называется Your library — там открой вкладку Artifacts",
+        "uk": "сторінка claude.ai/artifacts; на Free, Pro, Max і Ultra вона називається Your library — там відкрий вкладку Artifacts",
+        "en": "the page at claude.ai/artifacts; on Free, Pro, Max and Ultra it's called Your library — open its Artifacts tab",
+        "pl": "strona claude.ai/artifacts; w planach Free, Pro, Max i Ultra nazywa się Your library — otwórz tam zakładkę Artifacts"
       }
     },
     "a1_output_menu": {
@@ -46,13 +46,13 @@
         "pl": "w polu wiadomości: wynik → projekt graficzny"
       }
     },
-    "a1_output_dashboards": {
-      "label": "Output → Dashboards",
+    "a1_output_data": {
+      "label": "Output → Data",
       "hint": {
-        "ru": "в поле сообщения: результат → дашборд",
-        "uk": "у полі повідомлення: результат → дашборд",
-        "en": "in the message box",
-        "pl": "w polu wiadomości: wynik → dashboard"
+        "ru": "в поле сообщения: результат → данные, то есть дашборды; раньше шаблон назывался Dashboards",
+        "uk": "у полі повідомлення: результат → дані, тобто дашборди; раніше шаблон називався Dashboards",
+        "en": "in the message box; the template used to be called Dashboards",
+        "pl": "w polu wiadomości: wynik → dane, czyli dashboardy; wcześniej szablon nazywał się Dashboards"
       }
     },
     "a1_settings_capabilities": {
@@ -67,10 +67,10 @@
     "a1_code_execution_toggle": {
       "label": "Code execution and file creation",
       "hint": {
-        "ru": "переключатель «выполнение кода и создание файлов»; в части справки он называется Cloud code execution and file creation",
-        "uk": "перемикач «виконання коду і створення файлів»; у частині довідки він називається Cloud code execution and file creation",
-        "en": "a toggle; some help articles call it Cloud code execution and file creation",
-        "pl": "przełącznik „wykonywanie kodu i tworzenie plików”; w części pomocy nazywa się Cloud code execution and file creation"
+        "ru": "переключатель «выполнение кода и создание файлов»; в обновлённых настройках он называется Create and edit files, в части справки — Cloud code execution and file creation",
+        "uk": "перемикач «виконання коду і створення файлів»; в оновлених налаштуваннях він називається Create and edit files, у частині довідки — Cloud code execution and file creation",
+        "en": "a toggle; in the updated Settings layout it's called Create and edit files, and some help articles call it Cloud code execution and file creation",
+        "pl": "przełącznik „wykonywanie kodu i tworzenie plików”; w nowym układzie ustawień nazywa się Create and edit files, a w części pomocy — Cloud code execution and file creation"
       }
     },
     "a1_edit_with_claude": {
@@ -94,10 +94,10 @@
     "a1_export": {
       "label": "Export",
       "hint": {
-        "ru": "экспорт, вверху артефакта",
-        "uk": "експорт, угорі артефакту",
-        "en": "at the top of the artifact",
-        "pl": "eksport, u góry artefaktu"
+        "ru": "экспорт; в Docs и Design он в меню Share вверху артефакта",
+        "uk": "експорт; у Docs і Design він у меню Share угорі артефакту",
+        "en": "in Docs and Design it's in the Share menu at the top of the artifact",
+        "pl": "eksport; w Docs i Design jest w menu Share u góry artefaktu"
       }
     },
     "a1_share": {
@@ -118,6 +118,15 @@
         "pl": "tylko ty"
       }
     },
+    "a1_visibility_invited": {
+      "label": "Only people invited",
+      "hint": {
+        "ru": "только приглашённые",
+        "uk": "лише запрошені",
+        "en": "",
+        "pl": "tylko zaproszone osoby"
+      }
+    },
     "a1_visibility_link": {
       "label": "Anyone with the link",
       "hint": {
@@ -128,12 +137,12 @@
       }
     },
     "a1_visibility_org": {
-      "label": "Everyone in your organization",
+      "label": "Anyone at …",
       "hint": {
-        "ru": "все в твоей организации",
-        "uk": "усі у твоїй організації",
-        "en": "",
-        "pl": "wszyscy w twojej organizacji"
+        "ru": "все в твоей организации; вместо многоточия — её название",
+        "uk": "усі у твоїй організації; замість трьох крапок — її назва",
+        "en": "everyone in your organization; the dots stand for its name",
+        "pl": "wszyscy w twojej organizacji; zamiast wielokropka jest jej nazwa"
       }
     },
     "a1_publish": {
@@ -190,13 +199,22 @@
         "pl": "tylko odczyt"
       }
     },
+    "a1_docs_commenters": {
+      "label": "Commenters",
+      "hint": {
+        "ru": "чтение и комментарии",
+        "uk": "перегляд і коментарі",
+        "en": "can view and comment",
+        "pl": "odczyt i komentarze"
+      }
+    },
     "a1_docs_editors": {
       "label": "Editors",
       "hint": {
-        "ru": "чтение, правка, комментарии и экспорт",
-        "uk": "перегляд, редагування, коментарі й експорт",
-        "en": "can view, edit, comment and export",
-        "pl": "odczyt, edycja, komentarze i eksport"
+        "ru": "чтение, правка и комментарии",
+        "uk": "перегляд, редагування й коментарі",
+        "en": "can view, edit and comment",
+        "pl": "odczyt, edycja i komentarze"
       }
     }
   },
@@ -207,11 +225,11 @@
       "en": "on all plans, including Free",
       "pl": "we wszystkich planach, także w Free"
     },
-    "a1_dashboards_plans": {
-      "ru": "Pro, Max, Team и Enterprise",
-      "uk": "Pro, Max, Team і Enterprise",
-      "en": "Pro, Max, Team and Enterprise",
-      "pl": "Pro, Max, Team i Enterprise"
+    "a1_data_plans": {
+      "ru": "Pro, Max, Ultra, Team и Enterprise",
+      "uk": "Pro, Max, Ultra, Team і Enterprise",
+      "en": "Pro, Max, Ultra, Team and Enterprise",
+      "pl": "Pro, Max, Ultra, Team i Enterprise"
     },
     "a1_motion_plans": {
       "ru": "Team и Enterprise",
@@ -220,16 +238,16 @@
       "pl": "Team i Enterprise"
     },
     "a1_apps_storage_plans": {
-      "ru": "Pro, Max, Team и Enterprise",
-      "uk": "Pro, Max, Team і Enterprise",
-      "en": "Pro, Max, Team and Enterprise",
-      "pl": "Pro, Max, Team i Enterprise"
+      "ru": "Pro, Max, Ultra, Team и Enterprise",
+      "uk": "Pro, Max, Ultra, Team і Enterprise",
+      "en": "Pro, Max, Ultra, Team and Enterprise",
+      "pl": "Pro, Max, Ultra, Team i Enterprise"
     },
-    "a1_link_sharing_personal": {
-      "ru": "на Free, Pro и Max",
-      "uk": "на Free, Pro і Max",
-      "en": "on Free, Pro and Max",
-      "pl": "w planach Free, Pro i Max"
+    "a1_docs_sharing_by_plan": {
+      "ru": "на Free — по ссылке; на Pro, Max и Ultra — по ссылке или приглашением по email; в Team и Enterprise — конкретным людям, группе или всей организации, а наружу — только если разрешил владелец",
+      "uk": "на Free — за посиланням; на Pro, Max і Ultra — за посиланням або запрошенням на email; у Team і Enterprise — конкретним людям, групі або всій організації, а назовні — лише якщо дозволив власник",
+      "en": "on Free, by link; on Pro, Max and Ultra, by link or email invitation; on Team and Enterprise, with specific people, a group or the whole organization, and outside it only if the owner allows",
+      "pl": "w Free — przez link; w Pro, Max i Ultra — przez link lub zaproszenie e-mailem; w Team i Enterprise — konkretnym osobom, grupie lub całej organizacji, a na zewnątrz tylko wtedy, gdy zezwoli właściciel"
     },
     "a1_legacy_cutoff": {
       "ru": "16 сентября 2026 года",
@@ -244,10 +262,10 @@
       "pl": "14 grudnia 2026 r."
     },
     "a1_visibility_personal_plans": {
-      "ru": "Pro и Max",
-      "uk": "Pro і Max",
-      "en": "Pro and Max",
-      "pl": "Pro i Max"
+      "ru": "Pro, Max и Ultra",
+      "uk": "Pro, Max і Ultra",
+      "en": "Pro, Max and Ultra",
+      "pl": "Pro, Max i Ultra"
     },
     "a1_org_plans": {
       "ru": "Team и Enterprise",
@@ -264,16 +282,16 @@
       "pl": "zwykle ponad 15 linijek"
     },
     "a1_storage_max": {
-      "ru": "20 МБ на артефакт, только текст",
-      "uk": "20 МБ на артефакт, лише текст",
-      "en": "20 MB per artifact, text only",
-      "pl": "20 MB na artefakt, tylko tekst"
+      "ru": "по умолчанию 100 МБ или 25 000 записей на артефакт — что наступит раньше; файлы — до 20 МБ каждый",
+      "uk": "за замовчуванням 100 МБ або 25 000 записів на артефакт — що настане раніше; файли — до 20 МБ кожен",
+      "en": "by default 100 MB or 25,000 records per artifact, whichever comes first; files up to 20 MB each",
+      "pl": "domyślnie 100 MB lub 25 000 wpisów na artefakt — w zależności od tego, co nastąpi wcześniej; pliki do 20 MB każdy"
     },
     "a1_docs_export_formats": {
-      "ru": "Word (.docx), PDF, Markdown (.md) и Google Docs",
-      "uk": "Word (.docx), PDF, Markdown (.md) і Google Docs",
-      "en": "Word (.docx), PDF, Markdown (.md) and Google Docs",
-      "pl": "Word (.docx), PDF, Markdown (.md) i Google Docs"
+      "ru": "Word (.docx), PDF, Markdown (.md) и Google Docs, а в More formats — ещё HTML и простой текст",
+      "uk": "Word (.docx), PDF, Markdown (.md) і Google Docs, а в More formats — ще HTML і простий текст",
+      "en": "Word (.docx), PDF, Markdown (.md) and Google Docs, plus HTML and plain text under More formats",
+      "pl": "Word (.docx), PDF, Markdown (.md) i Google Docs, a w More formats także HTML i zwykły tekst"
     },
     "a1_slides_export_formats": {
       "ru": "PowerPoint или PDF, а ещё можно открыть как редактируемый файл в Google Slides",
@@ -282,10 +300,10 @@
       "pl": "PowerPoint lub PDF, a do tego można ją otworzyć jako edytowalny plik w Google Slides"
     },
     "a1_design_export_formats": {
-      "ru": "архив .zip, PDF, PowerPoint, Google Slides, отдельный HTML-файл или передача в Claude Code",
-      "uk": "архів .zip, PDF, PowerPoint, Google Slides, окремий HTML-файл або передавання в Claude Code",
-      "en": "a .zip archive, PDF, PowerPoint, Google Slides, a standalone HTML file or a handoff to Claude Code",
-      "pl": "archiwum .zip, PDF, PowerPoint, Google Slides, osobny plik HTML lub przekazanie do Claude Code"
+      "ru": "HTML, PDF, PNG или архив .zip, а ещё можно отправить дизайн в другие сервисы, например Canva, Gamma или Miro",
+      "uk": "HTML, PDF, PNG або архів .zip, а ще можна надіслати дизайн в інші сервіси, наприклад Canva, Gamma чи Miro",
+      "en": "HTML, PDF, PNG or a .zip archive, or send the design to other services such as Canva, Gamma or Miro",
+      "pl": "HTML, PDF, PNG lub archiwum .zip, a do tego można wysłać projekt do innych usług, np. Canva, Gamma lub Miro"
     },
     "a1_dashboards_sources": {
       "ru": "хранилища данных (Amazon Redshift, BigQuery, ClickHouse, Databricks, Snowflake) и подключённые к Claude приложения, например Salesforce",

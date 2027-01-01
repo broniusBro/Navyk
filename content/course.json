@@ -1118,10 +1118,10 @@
             {
               "id": "a1.7",
               "title": {
-                "ru": "Dashboards (бета)",
-                "uk": "Dashboards (бета)",
-                "en": "Dashboards (beta)",
-                "pl": "Dashboards (beta)"
+                "ru": "Data: дашборды из данных",
+                "uk": "Data: дашборди з даних",
+                "en": "Data: dashboards from your data",
+                "pl": "Data: dashboardy z danych"
               },
               "goal": "собрать дашборд из подключённых данных (Pro и выше)",
               "volatile": true,
@@ -1461,7 +1461,7 @@
                 "en": "Connecting from the directory",
                 "pl": "Podłączamy z katalogu"
               },
-              "goal": "подключить сервис через Customize > Connectors и включить его для конкретного чата",
+              "goal": "подключить сервис через страницу Plugins (раньше Customize) → коннекторы и включить его для конкретного чата",
               "volatile": true,
               "free_preview": false,
               "sources": [],

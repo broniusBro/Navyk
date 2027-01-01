@@ -1,31 +1,31 @@
 {
-  "_about": "Изменчивые значения модуля p3 «Автоматизация и запланированные задачи»: названия элементов интерфейса Claude Code (на английском, как в приложении), планы и лимиты. Подставляются в {{data.<раздел>.<ключ>}} при сборке. Префикс ключей pthree_ вместо p3_: регулярное выражение DATA_RE в scripts/build_content.py не допускает цифр в ключе. Источники и даты — content/data/volatile/p3.md. Проверено 2026-10-14. Переводы uk/en/pl добавлены 2026-10-14.",
+  "_about": "Изменчивые значения модуля p3 «Автоматизация и запланированные задачи»: названия элементов интерфейса Claude Code (на английском, как в приложении), планы и лимиты. Подставляются в {{data.<раздел>.<ключ>}} при сборке. Префикс ключей pthree_ вместо p3_: регулярное выражение DATA_RE в scripts/build_content.py не допускает цифр в ключе. Источники и даты — content/data/volatile/p3.md. Проверено 2027-01-01. Переводы uk/en/pl добавлены 2026-10-14. 2027-01: routines переименованы в cloud scheduled tasks; ключи с «routine» в имени оставлены ради совместимости.",
   "ui_paths": {
     "pthree_routines_page": {
       "label": "claude.ai/code/routines",
       "hint": {
-        "ru": "страница routines в веб-версии Claude Code",
-        "uk": "сторінка routines у вебверсії Claude Code",
-        "en": "the routines page in Claude Code on the web",
-        "pl": "strona routines w wersji webowej Claude Code"
+        "ru": "страница облачных запланированных задач (бывших routines) в веб-версии Claude Code",
+        "uk": "сторінка хмарних запланованих завдань (колишніх routines) у вебверсії Claude Code",
+        "en": "the cloud scheduled tasks page (formerly routines) in Claude Code on the web",
+        "pl": "strona zaplanowanych zadań w chmurze (dawniej routines) w wersji webowej Claude Code"
       }
     },
     "pthree_new_routine": {
-      "label": "New routine",
+      "label": "New task",
       "hint": {
-        "ru": "кнопка создания новой routine",
-        "uk": "кнопка створення нової routine",
-        "en": "",
-        "pl": "przycisk tworzenia nowej routine"
+        "ru": "кнопка, которая открывает окно New scheduled task",
+        "uk": "кнопка, що відкриває вікно New scheduled task",
+        "en": "opens the New scheduled task dialog",
+        "pl": "przycisk, który otwiera okno New scheduled task"
       }
     },
     "pthree_select_trigger": {
-      "label": "Select a trigger",
+      "label": "Trigger",
       "hint": {
-        "ru": "раздел выбора триггеров в форме routine",
-        "uk": "розділ вибору тригерів у формі routine",
-        "en": "the trigger section of the routine form",
-        "pl": "sekcja wyboru wyzwalaczy w formularzu routine"
+        "ru": "строка выбора триггеров в окне задачи; ещё один триггер добавляет кнопка +",
+        "uk": "рядок вибору тригерів у вікні завдання; ще один тригер додає кнопка +",
+        "en": "the trigger row in the task dialog; + adds another trigger",
+        "pl": "wiersz wyboru wyzwalaczy w oknie zadania; kolejny wyzwalacz dodaje przycisk +"
       }
     },
     "pthree_trigger_schedule": {
@@ -74,12 +74,12 @@
       }
     },
     "pthree_connectors": {
-      "label": "Connectors",
+      "label": "Advanced settings → Connectors",
       "hint": {
-        "ru": "список коннекторов внизу формы routine",
-        "uk": "список конекторів унизу форми routine",
-        "en": "the connector list at the bottom of the routine form",
-        "pl": "lista konektorów na dole formularza routine"
+        "ru": "вкладка коннекторов в расширенных настройках задачи",
+        "uk": "вкладка конекторів у розширених налаштуваннях завдання",
+        "en": "the connectors tab in the task's advanced settings",
+        "pl": "karta konektorów w ustawieniach zaawansowanych zadania"
       }
     },
     "pthree_run_now": {
@@ -100,22 +100,40 @@
         "pl": "poziom dostępu do internetu w ustawieniach środowiska"
       }
     },
-    "pthree_network_trusted": {
-      "label": "Trusted",
+    "pthree_network_none": {
+      "label": "None",
       "hint": {
-        "ru": "только список доверенных доменов по умолчанию",
-        "uk": "лише список довірених доменів за замовчуванням",
-        "en": "only the default list of trusted domains",
-        "pl": "tylko domyślna lista zaufanych domen"
+        "ru": "без доступа в интернет",
+        "uk": "без доступу до інтернету",
+        "en": "no internet access",
+        "pl": "bez dostępu do internetu"
       }
     },
-    "pthree_network_custom": {
-      "label": "Custom",
+    "pthree_network_limited": {
+      "label": "Limited",
       "hint": {
-        "ru": "свой список разрешённых доменов в поле Allowed domains",
-        "uk": "власний список дозволених доменів у полі Allowed domains",
-        "en": "your own list of permitted domains in the Allowed domains field",
-        "pl": "własna lista dozwolonych domen w polu Allowed domains"
+        "ru": "по умолчанию",
+        "uk": "за замовчуванням",
+        "en": "the default",
+        "pl": "domyślnie"
+      }
+    },
+    "pthree_allow_package_managers": {
+      "label": "Allow package managers",
+      "hint": {
+        "ru": "галочка уровня Limited: добавляет стандартный список доменов (реестры пакетов, GitHub, облачные SDK)",
+        "uk": "позначка рівня Limited: додає стандартний список доменів (реєстри пакетів, GitHub, хмарні SDK)",
+        "en": "a Limited-level checkbox that adds the default domain list (package registries, GitHub, cloud SDKs)",
+        "pl": "pole wyboru poziomu Limited: dodaje domyślną listę domen (rejestry pakietów, GitHub, SDK chmur)"
+      }
+    },
+    "pthree_allowed_domains": {
+      "label": "Allowed domains",
+      "hint": {
+        "ru": "поле уровня Limited, куда вписывают свои домены, по одному в строке",
+        "uk": "поле рівня Limited, куди вписують власні домени, по одному в рядку",
+        "en": "the field under Limited where you list your own domains, one per line",
+        "pl": "pole poziomu Limited, w które wpisuje się własne domeny, po jednej w wierszu"
       }
     },
     "pthree_network_full": {
@@ -128,21 +146,21 @@
       }
     },
     "pthree_desktop_new_routine": {
-      "label": "Code → Routines → New routine",
+      "label": "Code → Scheduled → New task",
       "hint": {
-        "ru": "в приложении Claude Desktop: вкладка Code, раздел Routines, новая задача",
-        "uk": "у застосунку Claude Desktop: вкладка Code, розділ Routines, нове завдання",
-        "en": "in the Claude Desktop app: the Code tab, then Routines, then a new task",
-        "pl": "w aplikacji Claude Desktop: karta Code, sekcja Routines, nowe zadanie"
+        "ru": "в старых версиях Claude Desktop — Routines → New routine",
+        "uk": "у старих версіях Claude Desktop — Routines → New routine",
+        "en": "Routines → New routine in older versions of Claude Desktop",
+        "pl": "w starszych wersjach Claude Desktop — Routines → New routine"
       }
     },
     "pthree_desktop_local": {
-      "label": "Local",
+      "label": "Advanced settings → General → Only on this computer",
       "hint": {
-        "ru": "локальная задача на твоём компьютере",
-        "uk": "локальне завдання на твоєму комп'ютері",
-        "en": "a local task on your computer",
-        "pl": "lokalne zadanie na twoim komputerze"
+        "ru": "переключатель: задача работает на твоём компьютере в локальной папке",
+        "uk": "перемикач: завдання працює на твоєму комп'ютері в локальній папці",
+        "en": "a switch that makes the task run on your computer in a local folder",
+        "pl": "przełącznik: zadanie działa na twoim komputerze w lokalnym folderze"
       }
     },
     "pthree_desktop_cloud": {
@@ -155,7 +173,7 @@
       }
     },
     "pthree_keep_awake": {
-      "label": "Settings > This computer > System > Keep computer awake",
+      "label": "Settings > Desktop app / Settings > This computer > System > Keep computer awake",
       "hint": {
         "ru": "не давать компьютеру засыпать в простое",
         "uk": "не давати комп'ютеру засинати під час простою",
@@ -166,10 +184,10 @@
   },
   "plans": {
     "pthree_routines_plans": {
-      "ru": "Pro, Max, Team и Enterprise",
-      "uk": "Pro, Max, Team і Enterprise",
-      "en": "Pro, Max, Team and Enterprise",
-      "pl": "Pro, Max, Team i Enterprise"
+      "ru": "Pro, Max, Ultra, Team и Enterprise",
+      "uk": "Pro, Max, Ultra, Team і Enterprise",
+      "en": "Pro, Max, Ultra, Team and Enterprise",
+      "pl": "Pro, Max, Ultra, Team i Enterprise"
     },
     "pthree_routines_status": {
       "ru": "исследовательская версия (research preview): поведение, лимиты и API могут меняться",
@@ -198,10 +216,10 @@
       "pl": "1 minuta"
     },
     "pthree_loop_expiry": {
-      "ru": "7 дней",
-      "uk": "7 днів",
-      "en": "7 days",
-      "pl": "7 dni"
+      "ru": "30 дней",
+      "uk": "30 днів",
+      "en": "30 days",
+      "pl": "30 dni"
     },
     "pthree_loop_max_tasks": {
       "ru": "50",
@@ -238,6 +256,12 @@
       "uk": "10 МБ",
       "en": "10 MB",
       "pl": "10 MB"
+    },
+    "pthree_desktop_min_interval": {
+      "ru": "1 минута, если расписание задаёт Claude; 1 час в формах",
+      "uk": "1 хвилина, якщо розклад задає Claude; 1 година у формах",
+      "en": "1 minute when Claude sets it; 1 hour in the forms",
+      "pl": "1 minuta, gdy harmonogram ustawia Claude; 1 godzina w formularzach"
     }
   }
 }

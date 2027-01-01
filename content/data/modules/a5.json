@@ -1,31 +1,31 @@
 {
-  "_about": "Изменчивые значения модуля a5 «Навыки и плагины»: названия элементов интерфейса Claude (на английском, как в приложении), планы и лимиты. Подставляются в {{data.<раздел>.<ключ>}} при сборке. Источники и даты — content/data/volatile/a5.md. Проверено 2026-10-14. Переводы uk/en/pl добавят переводчики.",
+  "_about": "Изменчивые значения модуля a5 «Навыки и плагины»: названия элементов интерфейса Claude (на английском, как в приложении), планы и лимиты. Подставляются в {{data.<раздел>.<ключ>}} при сборке. Источники и даты — content/data/volatile/a5.md. Проверено 2027-01-01. Переводы uk/en/pl добавят переводчики.",
   "ui_paths": {
     "a5_customize": {
-      "label": "Customize",
+      "label": "Plugins",
       "hint": {
-        "ru": "меню настройки Claude в левой боковой панели",
-        "uk": "меню налаштування Claude на лівій бічній панелі",
-        "en": "Claude's customisation menu",
-        "pl": "menu dostosowywania Claude na lewym pasku bocznym"
+        "ru": "раньше этот пункт назывался Customize",
+        "uk": "раніше цей пункт називався Customize",
+        "en": "formerly called Customize",
+        "pl": "wcześniej ta pozycja nazywała się Customize"
       }
     },
     "a5_customize_skills": {
-      "label": "Customize → Skills",
+      "label": "Plugins → Your plugins",
       "hint": {
-        "ru": "боковая панель → настройка → вкладка навыков",
-        "uk": "бічна панель → налаштування → вкладка навичок",
-        "en": "in the left sidebar",
-        "pl": "pasek boczny → dostosowywanie → karta skilli"
+        "ru": "твои навыки и плагины с переключателями; в старом интерфейсе — Customize → Skills",
+        "uk": "твої навички й плагіни з перемикачами; у старому інтерфейсі — Customize → Skills",
+        "en": "your skills and plugins with their toggles; in the older layout, Customize → Skills",
+        "pl": "twoje skille i wtyczki z przełącznikami; w starym interfejsie — Customize → Skills"
       }
     },
     "a5_upload_skill": {
-      "label": "Upload skill",
+      "label": "Add → Upload plugin",
       "hint": {
-        "ru": "загрузить навык из ZIP-архива",
-        "uk": "завантажити навичку з ZIP-архіву",
-        "en": "from a ZIP file",
-        "pl": "wgraj skill z archiwum ZIP"
+        "ru": "загрузить ZIP с папкой навыка; в старом интерфейсе — Customize → Skills → + → + Create skill → Upload a skill",
+        "uk": "завантажити ZIP із текою навички; у старому інтерфейсі — Customize → Skills → + → + Create skill → Upload a skill",
+        "en": "upload a ZIP of your skill folder; in the older layout, Customize → Skills → + → + Create skill → Upload a skill",
+        "pl": "wgraj ZIP z folderem skilla; w starym interfejsie — Customize → Skills → + → + Create skill → Upload a skill"
       }
     },
     "a5_add": {
@@ -38,12 +38,12 @@
       }
     },
     "a5_code_execution": {
-      "label": "Settings → Capabilities → Code execution and file creation",
+      "label": "Settings → Capabilities → Create and edit files",
       "hint": {
-        "ru": "настройки → возможности → выполнение кода и создание файлов",
-        "uk": "налаштування → можливості → виконання коду та створення файлів",
-        "en": "",
-        "pl": "ustawienia → możliwości → wykonywanie kodu i tworzenie plików"
+        "ru": "настройки → возможности → создание и правка файлов; раньше пункт назывался Code execution and file creation",
+        "uk": "налаштування → можливості → створення й редагування файлів; раніше пункт називався Code execution and file creation",
+        "en": "formerly called Code execution and file creation",
+        "pl": "ustawienia → możliwości → tworzenie i edycja plików; wcześniej: Code execution and file creation"
       }
     },
     "a5_edit_with_claude": {
@@ -55,15 +55,6 @@
         "pl": "zaznacz tekst w pliku skilla i poproś Claude o poprawki"
       }
     },
-    "a5_customize_plugins_discover": {
-      "label": "Customize → Plugins → Discover",
-      "hint": {
-        "ru": "боковая панель → настройка → плагины → каталог",
-        "uk": "бічна панель → налаштування → плагіни → каталог",
-        "en": "in the left sidebar",
-        "pl": "pasek boczny → dostosowywanie → wtyczki → katalog"
-      }
-    },
     "a5_slash_menu": {
       "label": "/",
       "hint": {
@@ -73,40 +64,22 @@
         "pl": "ukośnik w polu wiadomości lub przycisk „+”: lista skilli i poleceń"
       }
     },
-    "a5_directory_tabs": {
-      "label": "Skills · Connectors · Plugins",
+    "a5_your_plugins": {
+      "label": "Your plugins",
       "hint": {
-        "ru": "вкладки навыков, коннекторов и плагинов",
-        "uk": "вкладки навичок, конекторів і плагінів",
-        "en": "",
-        "pl": "karty skilli, konektorów i wtyczek"
-      }
-    },
-    "a5_discover": {
-      "label": "Discover",
-      "hint": {
-        "ru": "каталог на вкладке",
-        "uk": "каталог на вкладці",
-        "en": "",
-        "pl": "katalog na karcie"
-      }
-    },
-    "a5_plugins_tab": {
-      "label": "Plugins",
-      "hint": {
-        "ru": "вкладка плагинов в Customize",
-        "uk": "вкладка плагінів у Customize",
-        "en": "",
-        "pl": "karta wtyczek w Customize"
+        "ru": "твои плагины, в том числе от организации и присланные коллегами",
+        "uk": "твої плагіни, зокрема від організації та надіслані колегами",
+        "en": "including plugins from your organisation and ones shared with you",
+        "pl": "twoje wtyczki, także od organizacji i udostępnione przez współpracowników"
       }
     }
   },
   "plans": {
     "a5_plugins_plans": {
-      "ru": "только на платных планах: Pro, Max, Team и Enterprise",
-      "uk": "лише на платних планах: Pro, Max, Team і Enterprise",
-      "en": "only on paid plans: Pro, Max, Team and Enterprise",
-      "pl": "tylko w płatnych planach: Pro, Max, Team i Enterprise"
+      "ru": "на всех планах",
+      "uk": "на всіх планах",
+      "en": "on all plans",
+      "pl": "we wszystkich planach"
     },
     "a5_org_skills_plans": {
       "ru": "Team и Enterprise",
@@ -123,10 +96,10 @@
       "pl": "64 znaków"
     },
     "a5_skill_description_max": {
-      "ru": "200 символов",
-      "uk": "200 символів",
-      "en": "200 characters",
-      "pl": "200 znaków"
+      "ru": "1024 символов",
+      "uk": "1024 символів",
+      "en": "1,024 characters",
+      "pl": "1024 znaków"
     }
   }
 }

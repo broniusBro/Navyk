@@ -1,5 +1,5 @@
 {
-  "_about": "Изменчивые значения модуля a6 «Длинные задачи»: названия элементов интерфейса Claude (на английском, как в приложении), планы и лимиты. Подставляются в {{data.<раздел>.<ключ>}} при сборке. Источники и даты — content/data/volatile/a6.md. Проверено 2026-10-14. Переводы uk/en/pl добавят переводчики.",
+  "_about": "Изменчивые значения модуля a6 «Длинные задачи»: названия элементов интерфейса Claude (на английском, как в приложении), планы и лимиты. Подставляются в {{data.<раздел>.<ключ>}} при сборке. Источники и даты — content/data/volatile/a6.md. Проверено 2027-01-01. Переводы uk/en/pl добавят переводчики.",
   "ui_paths": {
     "a6_cowork_switch": {
       "label": "Cowork",
@@ -31,10 +31,10 @@
     "a6_approve_skip": {
       "label": "Skip all approvals",
       "hint": {
-        "ru": "без пауз и без проверок",
-        "uk": "без пауз і без перевірок",
-        "en": "no pauses, no checks",
-        "pl": "bez przerw i bez sprawdzania"
+        "ru": "без пауз и без проверок; только в старом интерфейсе",
+        "uk": "без пауз і без перевірок; лише в старому інтерфейсі",
+        "en": "no pauses, no checks; older layout only",
+        "pl": "bez przerw i bez sprawdzania; tylko w starym interfejsie"
       }
     },
     "a6_allow": {
@@ -92,12 +92,12 @@
       }
     },
     "a6_enable_computer_use": {
-      "label": "Settings → General → Enable computer use",
+      "label": "Settings → Capabilities → Enable computer use",
       "hint": {
-        "ru": "включить управление компьютером",
-        "uk": "увімкнути керування комп'ютером",
-        "en": "",
-        "pl": "włącz sterowanie komputerem"
+        "ru": "включить управление компьютером; если раздела нет — Settings → System, блок This computer",
+        "uk": "увімкнути керування комп'ютером; якщо розділу немає — Settings → System, блок This computer",
+        "en": "if there's no such section, look in Settings → System, under This computer",
+        "pl": "włącz sterowanie komputerem; jeśli nie ma tej sekcji — Settings → System, blok This computer"
       }
     },
     "a6_preferred_browser": {
@@ -121,46 +121,52 @@
   },
   "plans": {
     "a6_long_tasks_plans": {
-      "ru": "только на платных планах: Pro, Max, Team и Enterprise; на Free их пока нет",
-      "uk": "лише на платних планах: Pro, Max, Team і Enterprise; на Free їх поки немає",
-      "en": "paid plans only: Pro, Max, Team and Enterprise; not on Free yet",
-      "pl": "tylko w płatnych planach: Pro, Max, Team i Enterprise; w Free na razie ich nie ma"
+      "ru": "только на платных планах: Pro, Max, Ultra, Team и Enterprise; на Free их нет",
+      "uk": "лише на платних планах: Pro, Max, Ultra, Team і Enterprise; на Free їх немає",
+      "en": "paid plans only: Pro, Max, Ultra, Team and Enterprise; not on Free",
+      "pl": "tylko w płatnych planach: Pro, Max, Ultra, Team i Enterprise; w Free ich nie ma"
     },
     "a6_merge_rollout": {
-      "ru": "с 16 сентября 2026 года постепенно для Pro и Max, Team и Free — позже",
-      "uk": "з 16 вересня 2026 року поступово для Pro і Max, для Team і Free — пізніше",
-      "en": "rolling out gradually from 16 September 2026 to Pro and Max, with Team and Free to follow",
-      "pl": "od 16 września 2026 r. stopniowo dla Pro i Max, dla Team i Free — później"
+      "ru": "на Pro, Max и Ultra — в вебе, на компьютере и телефоне, постепенно; на Team и Enterprise — если администратор включил объединение",
+      "uk": "на Pro, Max і Ultra — у вебі, на комп'ютері й телефоні, поступово; на Team і Enterprise — якщо адміністратор увімкнув об'єднання",
+      "en": "rolling out on Pro, Max and Ultra on the web, desktop and mobile; on Team and Enterprise once your admin turns it on",
+      "pl": "w Pro, Max i Ultra — w przeglądarce, na komputerze i telefonie, stopniowo; w Team i Enterprise — jeśli administrator włączył połączenie"
     },
     "a6_cloud_plans": {
-      "ru": "на Pro и Max — все новые задачи с 6 октября 2026 года, на Team — в бете",
-      "uk": "на Pro і Max — усі нові завдання з 6 жовтня 2026 року, на Team — у беті",
-      "en": "on Pro and Max, all new tasks since 6 October 2026; in beta on Team",
-      "pl": "w Pro i Max — wszystkie nowe zadania od 6 października 2026 r., w Team — w becie"
+      "ru": "на Pro, Max и Ultra — все новые задачи с 6 октября 2026 года; на Team и Enterprise — если владелец включил облачный режим",
+      "uk": "на Pro, Max і Ultra — усі нові завдання з 6 жовтня 2026 року; на Team і Enterprise — якщо власник увімкнув хмарний режим",
+      "en": "on Pro, Max and Ultra, all new tasks since 6 October 2026; on Team and Enterprise, if the owner has turned on cloud mode",
+      "pl": "w Pro, Max i Ultra — wszystkie nowe zadania od 6 października 2026 r.; w Team i Enterprise — jeśli właściciel włączył tryb w chmurze"
     },
     "a6_computer_use_plans": {
-      "ru": "бета, только на Pro и Max, в приложении Claude для macOS и Windows",
-      "uk": "бета, лише на Pro і Max, у застосунку Claude для macOS і Windows",
-      "en": "in beta, Pro and Max only, in the Claude app for macOS and Windows",
-      "pl": "beta, tylko w Pro i Max, w aplikacji Claude na macOS i Windows"
+      "ru": "на Pro, Max и Ultra — в приложении Claude для macOS и Windows; на Team и Enterprise — бета, если включил владелец",
+      "uk": "на Pro, Max і Ultra — у застосунку Claude для macOS і Windows; на Team і Enterprise — бета, якщо ввімкнув власник",
+      "en": "on Pro, Max and Ultra in the Claude app for macOS and Windows; in beta on Team and Enterprise if the owner has turned it on",
+      "pl": "w Pro, Max i Ultra — w aplikacji Claude na macOS i Windows; w Team i Enterprise — beta, jeśli włączył ją właściciel"
     },
     "a6_builtin_browser_plans": {
-      "ru": "раскатывается постепенно на Pro, Max и Team, на Enterprise — если включил владелец; приложение для macOS, Windows и Linux (бета)",
-      "uk": "розгортається поступово на Pro, Max і Team, на Enterprise — якщо ввімкнув власник; застосунок для macOS, Windows і Linux (бета)",
-      "en": "rolling out gradually to Pro, Max and Team, and to Enterprise if the owner has turned it on; desktop app for macOS, Windows and Linux (beta)",
-      "pl": "wdrażana stopniowo w Pro, Max i Team, w Enterprise — jeśli włączył ją właściciel; aplikacja na macOS, Windows i Linux (beta)"
+      "ru": "Pro, Max и Ultra, а также Team и Enterprise, если владелец не выключил; приложение для macOS, Windows и Linux (бета)",
+      "uk": "Pro, Max і Ultra, а також Team і Enterprise, якщо власник не вимкнув; застосунок для macOS, Windows і Linux (бета)",
+      "en": "Pro, Max and Ultra, plus Team and Enterprise unless the owner has turned it off; desktop app for macOS, Windows and Linux (beta)",
+      "pl": "Pro, Max i Ultra, a także Team i Enterprise, jeśli właściciel jej nie wyłączył; aplikacja na macOS, Windows i Linux (beta)"
     },
     "a6_scheduled_plans": {
-      "ru": "Pro, Max, Team и Enterprise",
-      "uk": "Pro, Max, Team і Enterprise",
-      "en": "Pro, Max, Team and Enterprise",
-      "pl": "Pro, Max, Team i Enterprise"
+      "ru": "Pro, Max, Ultra, Team и Enterprise",
+      "uk": "Pro, Max, Ultra, Team і Enterprise",
+      "en": "Pro, Max, Ultra, Team and Enterprise",
+      "pl": "Pro, Max, Ultra, Team i Enterprise"
     },
     "a6_mobile_plans": {
-      "ru": "в вебе и на телефоне — Pro и Max, на Team это бета, на Enterprise — если включил администратор",
-      "uk": "у вебі й на телефоні — Pro і Max, на Team це бета, на Enterprise — якщо ввімкнув адміністратор",
-      "en": "on the web and on your phone for Pro and Max; in beta on Team; on Enterprise if your admin has turned it on",
-      "pl": "w przeglądarce i na telefonie — Pro i Max, w Team to beta, w Enterprise — jeśli włączył to administrator"
+      "ru": "в вебе и на телефоне — Pro, Max и Ultra, на Team это бета, на Enterprise — если включил владелец",
+      "uk": "у вебі й на телефоні — Pro, Max і Ultra, на Team це бета, на Enterprise — якщо ввімкнув власник",
+      "en": "on the web and on your phone for Pro, Max and Ultra; in beta on Team; on Enterprise if the owner has turned it on",
+      "pl": "w przeglądarce i na telefonie — Pro, Max i Ultra, w Team to beta, w Enterprise — jeśli włączył to właściciel"
+    },
+    "a6_default_approval": {
+      "ru": "на Pro, Max, Ultra и Team по умолчанию постепенно становится Auto — Claude работает сам, а каждое действие проверяется автоматически; на Enterprise по умолчанию Manual — Claude спрашивает перед действием",
+      "uk": "на Pro, Max, Ultra і Team за замовчуванням поступово стає Auto — Claude працює сам, а кожна дія перевіряється автоматично; на Enterprise за замовчуванням Manual — Claude питає перед дією",
+      "en": "on Pro, Max, Ultra and Team, Auto is gradually becoming the default: Claude works on its own and every action is checked automatically; on Enterprise the default is Manual: Claude asks before acting",
+      "pl": "w Pro, Max, Ultra i Team domyślnie stopniowo staje się Auto — Claude działa sam, a każde działanie jest sprawdzane automatycznie; w Enterprise domyślnie jest Manual — Claude pyta przed działaniem"
     }
   },
   "limits": {
